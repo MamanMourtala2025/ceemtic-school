@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/verifier/:code", "destination": "/index.html" }]
+}
