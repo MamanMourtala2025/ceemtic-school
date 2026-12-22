@@ -1,3 +1,7 @@
 {
-  "rewrites": [{ "source": "/verifier/:code", "destination": "/index.html" }]
+  "rewrites": [
+    { "source": "/verifier/:code", "destination": "/index.html" },
+    { "source": "/conditions", "destination": "/index.html" },
+    { "source": "/confidentialite", "destination": "/index.html" }
+  ]
 }
